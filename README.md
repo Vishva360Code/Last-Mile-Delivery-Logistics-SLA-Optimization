@@ -14,7 +14,7 @@
 
 ## Executive Dashboard Preview
 
-![Last-Mile Delivery & Logistics Performance Dashboard](ASSETS/dashboard_preview.png)
+![Last-Mile Delivery & Logistics Performance Dashboard](ASSETS/Last_Mile_delivery_and_Logistics_Performance_Dashboard.png)
 
 ---
 
