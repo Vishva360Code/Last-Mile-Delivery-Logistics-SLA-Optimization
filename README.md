@@ -14,7 +14,7 @@
 
 ## Executive Dashboard Preview
 
-![Last-Mile Delivery & Logistics Performance Dashboard](assets/dashboard_preview.png)
+![Last-Mile Delivery & Logistics Performance Dashboard](ASSETS/dashboard_preview.png)
 
 ---
 
@@ -70,7 +70,7 @@ Last-Mile-Delivery-SLA-Optimization/
 ---
 
 ## How to Run & Explore
-1. **Power BI Report:** Open `powerbi/Last_Mile_Delivery_and_SLA_Optimization.pbix` in **Power BI Desktop** and filter by `Order Month`, `Hub-ID` (search-enabled), or `Delivery Performance`.
+1. **Power BI Report:** Open `POWERBI/Last_Mile_Delivery_and_SLA_Optimization.pbix` in **Power BI Desktop** and filter by `Order Month`, `Hub-ID` (search-enabled), or `Delivery Performance`.
 2. **SQL Queries:** Run `sql/logistics_sla_analysis.sql` and `Last_Mile_Delivery_Analysis.sql` against the `orders_clean` and `hub_rider_clean` tables to reproduce all dashboard metrics.
 3. **Python Pipeline:** Execute `Last_Mile_Delivery_Analysis.ipynb` to reproduce data standardization and delay bucket classification.
 4. **Full Documentation:** Read `PROJECT_DOCUMENTATION.md` for complete DAX formulas, star-schema details, and strategic recommendations.
